@@ -31,36 +31,18 @@ Modified: 2023-01-13 09:30:00
 - Número de expediente dn donde se decretó la pensión.
 - Archivo PDF de su Credencial de Elector por ambos lados
 - Archivo PDF del comprobante de domicilio no mayor a tres meses
-- [Archivo JPEG con la Autorización de Transferencia de Datos Personales con su firma autógrafa](https://storage.googleapis.com/pjecz-consultas/Sistemas/autorizacion-transferencia-datos-personales.pdf)
+- Archivo JPEG con la Autorización de Transferencia de Datos Personales con su firma autógrafa
 
 Ya una vez inscrito(a) en un trascurso **no mayor a 10 días hábiles** se le notificará el día y la hora en que podrá pasar por su tarjeta de débito, al juzgado en donde se realiza el pago de la pensión, para lo cual deberá llevar en **original y copia el INE y el comprobante de domicilio**, así como el nombre correcto de o las persona(s) que designará como **beneficiarios del seguro de vida.**
 
 ## Aviso de Transferencia de Datos Personales
 
-1. Autoriza al Poder Judicial del Estado de Coahuila de Zaragoza a compartir, en calidad de
-Responsable, a realizar tratamiento de la información personal entregada (entendido este como
-recolección, intercambio, actualización, procesamiento, reproducción, compilación,
-almacenamiento, uso, sistematización y organización de datos personales, todos ellos de forma
-parcial o total) conforme a su Política de Privacidad, disponible en su portal en internet
-www.pjecz.gob.mx
-1. Entiende que la información será utilizada, para procesos pre-contractuales, contractuales,
-poscontractuales, comerciales, de atención al cliente y mercadeo, procesamiento, investigación,
-capacitación, acreditación, consolidación, organización, actualización, reporte, estadística,
-encuestas, atención, trámite, y en general para facilitar, promover, permitir o mantener relaciones
-de comerciales.
-1. Los titulares de los datos personales podrán ejercer los derechos establecidos en las leyes
-vigentes, incluyendo conocerlos, actualizarlos, rectificarlos, conocer cómo han sido utilizados,
-presentar solicitudes a la Banco Santander México, S.A., Institución de Banca Múltiple, Grupo
-Financiero Santander México y solicitar prueba de la autorización, o revocarla.
-1. Autoriza la circulación y la transferencia de sus datos, sin limitación en cuanto al país de destino,
-únicamente cuando sea necesario para dar cumplimiento a lo establecido en el presente
-documento.
-1. Cuando aplique, autoriza, en calidad de representante legal el tratamiento de los menores de
-edad que se identificarán plenamente, el tratamiento de sus datos personales, para lo cual
-certifica que consultó su opinión y obtuvo su aprobación previa a la entrega de los datos.
-1. Cuando aplique, autoriza a entregar la información para el cumplimiento de la ley.
-
-De clic aquí para descargar el formato para la [Autorización de Transferencia de Datos Personales](https://storage.googleapis.com/pjecz-consultas/Sistemas/autorizacion-transferencia-datos-personales.pdf).
+1. Autoriza al Poder Judicial del Estado de Coahuila de Zaragoza a compartir, en calidad de Responsable, a realizar tratamiento de la información personal entregada (entendido este como recolección, intercambio, actualización, procesamiento, reproducción, compilación, almacenamiento, uso, sistematización y organización de datos personales, todos ellos de forma parcial o total) conforme a su Política de Privacidad, disponible en su portal en internet www.pjecz.gob.mx
+2. Entiende que la información será utilizada, para procesos pre-contractuales, contractuales, poscontractuales, comerciales, de atención al cliente y mercadeo, procesamiento, investigación, capacitación, acreditación, consolidación, organización, actualización, reporte, estadística, encuestas, atención, trámite, y en general para facilitar, promover, permitir o mantener relaciones de comerciales.
+3. Los titulares de los datos personales podrán ejercer los derechos establecidos en las leyes vigentes, incluyendo conocerlos, actualizarlos, rectificarlos, conocer cómo han sido utilizados, presentar solicitudes a la Banco Santander México, S.A., Institución de Banca Múltiple, Grupo Financiero Santander México y solicitar prueba de la autorización, o revocarla.
+4. Autoriza la circulación y la transferencia de sus datos, sin limitación en cuanto al país de destino, únicamente cuando sea necesario para dar cumplimiento a lo establecido en el presente documento.
+5. Cuando aplique, autoriza, en calidad de representante legal el tratamiento de los menores de edad que se identificarán plenamente, el tratamiento de sus datos personales, para lo cual certifica que consultó su opinión y obtuvo su aprobación previa a la entrega de los datos.
+6. Cuando aplique, autoriza a entregar la información para el cumplimiento de la ley.
 
 ## Se requiere cuenta en Google para este formulario
 
